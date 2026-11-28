@@ -1,3 +1,7 @@
-__pycache__/
-*.py[cod]
-.venv/
+# Ignore files by default, but let Git find paper content in subdirectories.
+*
+!*/
+!/.gitignore
+!*.tex
+!*.bib
+!/tmp/3779208.3805963-1.pdf
